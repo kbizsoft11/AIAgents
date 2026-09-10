@@ -13,6 +13,8 @@ from dotenv import load_dotenv
 load_dotenv()
 import os
 
+import utils.transport
+import utils.session
 # ============================================================
 # CONFIG — Replace with your actual keys
 # ============================================================
